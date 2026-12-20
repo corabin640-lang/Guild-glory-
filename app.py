@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  JXE BR RANK GLORY — Master Web System & Core Automation
+#  DARK BR RANK GLORY — Master Web System & Core Automation
 #  Brand: JXE | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
 # ==============================================================================
 
