@@ -1,2 +1,3 @@
-# Guild-glory-
-Simple glory bot 
+# Obito
+
+Initial repository setup for Zip2Git.
