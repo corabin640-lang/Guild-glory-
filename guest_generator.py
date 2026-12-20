@@ -69,9 +69,9 @@ class Config:
         "US": "es", "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "es"
     }
 
-    BRAND = "JXE"
-    PASSWORD_PREFIX = "JXE"
-    NICK_PREFIX = "JXE"
+    BRAND = "DARK"
+    PASSWORD_PREFIX = "DARK"
+    NICK_PREFIX = "DARK"
 
 
 def canonical_region(region: str) -> str:
